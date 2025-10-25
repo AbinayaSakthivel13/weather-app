@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloud Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <h1>🌦️ Cloud Weather Dashboard</h1>
+    <p>Get real-time weather updates from the cloud ☁️</p>
+
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Enter city name...">
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div class="weather-card" id="weatherCard">
+      <h2 id="cityName"></h2>
+      <img id="weatherIcon" src="" alt="" />
+      <h3 id="temp"></h3>
+      <p id="condition"></p>
+      <p id="humidity"></p>
+      <p id="wind"></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>Powered by OpenWeather API | Built on Cloud ☁️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
